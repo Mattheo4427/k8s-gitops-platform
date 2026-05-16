@@ -1,10 +1,12 @@
 resources:
   - ../../base
 
+namespace: dev
+
 patches:
   - target:
       kind: Deployment
-      name: nginx-demo
+      name: nginx
     patch: |-
       - op: replace
         path: /spec/replicas
