@@ -9,7 +9,10 @@ spec:
   source:
     repoURL: https://github.com/Mattheo4427/k8s-gitops-platform.git
     targetRevision: main
-    path: demo-nginx-yaml/overlays/dev
+    path: charts/nginx-demo
+    helm:
+      valueFiles:
+        - ../../environments/dev-values.yaml
 
   destination:
     server: https://kubernetes.default.svc
